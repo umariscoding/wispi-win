@@ -1,0 +1,41 @@
+# Build directories
+build/
+cmake_build_debug/
+cmake_build_release/
+out/
+dist/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.sln
+
+# CMake
+CMakeUserPresets.json
+CMakeCache.txt
+
+# Environment
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temp
+*.tmp
+*.temp
+__pycache__/
+*.o
+*.obj
